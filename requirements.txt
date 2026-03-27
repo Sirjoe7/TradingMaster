@@ -1,0 +1,31 @@
+# Backend Dependencies
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+python-multipart==0.0.6
+
+# MetaTrader 5
+MetaTrader5==5.0.45
+
+# Data Analysis
+pandas==2.1.4
+pandas-ta==0.3.14b0
+numpy==1.24.3
+
+# HTTP Requests
+httpx==0.25.2
+aiohttp==3.9.1
+
+# Database (for trade history)
+sqlalchemy==2.0.23
+sqlite3
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Logging
+loguru==0.7.2
+
+# Async Support
+asyncio
+websockets==12.0
